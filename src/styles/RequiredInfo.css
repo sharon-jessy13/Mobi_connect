@@ -1,0 +1,53 @@
+/* .required-info {
+    display: flex;
+    align-items: center;
+    gap: 8px !important;
+    cursor: pointer;
+    margin: 0;
+    padding: 16px 32px;
+
+  }
+  
+  .clipboard-icon {
+    font-size: 24px;
+    color: #333333;
+    
+  }
+  
+  .required-text {
+    font-size: 18px; 
+    font-weight: 700;
+    color: #333333;
+    font-family: "Samsung InterFace", "Segoe UI", Arial, sans-serif;
+  }
+   */
+
+   /* This is the main container */
+.required-info {
+  display: flex;
+    align-items: center;
+    gap: 8px !important;
+    cursor: pointer;
+    margin: 0;
+    padding: 16px 32px;
+}
+
+/* This container uses flexbox to align the icon and text */
+.required-info-header {
+  display: flex;
+  align-items: center; 
+  gap: 10px; 
+}
+
+/* This styles your icon image */
+.clipboard-icon {
+  width: 24px;  
+  height: 24px;
+}
+
+/* This styles the "Required Information" text */
+.required-info-text {
+  font-size: 16px;
+  font-weight: 700;  /* Bold text */
+  color: #333;      /* Dark color */
+}

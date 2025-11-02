@@ -1,0 +1,441 @@
+/* General Page Wrapper */
+.mobi_connet-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+  background: #ffffff;
+  font-family: "Samsung InterFace", "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  overflow-x: hidden;
+}
+
+/* Main Form Container */
+.mobi_connet {
+  background: #F9FAFB;
+  padding: 20px 24px;
+  margin: 0 16px 16px 16px;
+  border-radius: 8px;
+}
+
+/* Form Header */
+.mobi_connet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  border-bottom: none;
+  position: relative;
+}
+
+.mobi_connet-header-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+.mobi_connet-fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobi_connet-label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.mobi_connet-field .mobi_connet-radio-group input[type="radio"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #dee2e6;
+  border-radius: 50%;
+  background: white;
+  position: relative;
+  cursor: pointer;
+  box-sizing: border-box; 
+}
+
+.mobi_connet-radio-group {
+  display: flex;
+  gap: 32px;
+}
+.mobi_connet-radio-label{
+ display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.mobi_connet-field .mobi_connet-radio-group input[type="radio"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #dee2e6;
+  border-radius: 50%;
+  background: white;
+  position: relative;
+  cursor: pointer;
+}
+
+.mobi_connet-field .mobi_connet-radio-group input[type="radio"]:checked {
+  border-color: rgba(56, 174, 224, 1);
+  background: white;
+}
+
+.mobi_connet-field .mobi_connet-radio-group input[type="radio"]:checked::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(56, 174, 224, 1) !important;
+}
+
+.mobi_connet-radio-label input[type="radio"] + span {
+  font-weight: 500;
+  color: #555; 
+}
+
+/* 6. Text style for checked buttons */
+.mobi_connet-radio-label input[type="radio"]:checked + span {
+  font-weight: 700; 
+  color: #000;
+}
+
+.mobi_connet-field .mobi_connet-radio-group input[type="radio"]:checked + .radio-text {
+  font-weight: 500;
+  color: #333;
+}
+
+.mobi_connet-note-btn {
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 4px;
+}
+.mobi_connet-note-btn:hover {
+  color: #007bff;
+}
+.mobi_connet-note-btn:focus{
+    outline: none;
+}
+
+.row.controls-row {
+    display: grid;
+    grid-template-columns: 0.6fr 0.6fr 0.6fr auto;
+    margin-top: 12px;
+    width: 1280px;
+    margin-bottom: 10px;
+}
+.control {
+    display: flex;
+    flex-direction: column;
+    width: 410px;
+}
+
+
+
+/* General Field Styling */
+.mobi_connet-field {
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+/* Label for controls and fields */
+.control-label {
+  display: block; 
+  font-weight: 650; 
+  color: #333; 
+  margin-bottom: 6px; 
+  font-size: 14px;
+  text-align: left; /* Ensures left alignment */
+}
+
+.mobi_connet-required {
+  color: #d93025;
+}
+
+/* Input for controls and textareas */
+.control-input,
+.mobi_connet-field textarea.control-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box; 
+  font-family: inherit;
+  text-align: left;
+  align-content: center;
+  
+}
+
+.control-input:focus,
+.mobi_connet-field textarea.control-input:focus {
+  outline: none;
+  border-color: #D0D5DD;
+  
+}
+
+.mobi_connet-field textarea {
+  resize:none; 
+}
+#macAddress.control-input,
+#assetNumber.control-input,
+#modelNumber.control-input {
+  height: 48px;
+  width: 415px;
+  max-width: 100%; 
+  resize: none; 
+}
+#macAddress.control-input {
+  color: #B9B9C3;       /* Faded text color */
+  letter-spacing: 5px; /* The wide spacing */
+  font-weight: 400;   /* Regular font weight */
+  
+}
+/* Justification Textarea */
+#justification.control-input {
+  height: 90px;
+  /* width: 1320px; */
+  
+
+}
+
+/* Comments Textarea */
+#comments.control-input {
+  height: 90px;
+  /* width: 1320px; */
+  max-width: 100%; /* Good for responsiveness */
+}
+
+
+
+
+/* File Upload Field - FIGMA STYLED */
+.mobi_connet-file-upload {
+  display: flex;
+  border: 2px dashed #d0d0d0;
+  border-radius: 8px; /* Rounded corners for the dashed border */
+  background-color: #ffffff; /* 2. White background inside */
+  align-items: center;
+  /* padding: 12px; */
+  box-sizing: border-box;
+  flex-wrap: nowrap;
+  width: 457px;
+}
+
+.mobi_connet-file-dropzone {
+  flex-grow: 1;
+  border: none;
+  border-radius: 0;
+  padding: 8px;
+  display: flex;
+  flex-direction: row; 
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  background-color: transparent;
+  text-align: left;
+  color: #555;
+}
+
+.mobi_connet-file-dropzone:hover {
+  background-color: #f0f0f0;
+}
+
+.mobi_connet-file-dropzone input[type='file'] {
+  display: none;
+}
+
+.mobi_connet-file-icon {
+  font-size: 24px;
+  color: #888;
+  margin-bottom: 0;
+}
+
+/* Wrapper for text */
+.mobi_connet-file-dropzone div {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobi_connet-file-dropzone span,
+.mobi_connet-file-dropzone small {
+  display: block;
+  line-height: 1.2;
+  color: #333;
+}
+.mobi_connet-file-dropzone span {
+  font-weight: 700;
+  color: #333; 
+}
+
+/* 2. Makes "Excel format..." text light gray */
+.mobi_connet-file-dropzone small {
+  font-size: 12px;
+  color: #888; 
+  margin-top: 2px;
+}
+.mobi_connet-upload-btn {
+  background-color: #fff;
+  border: 1px solid #38AEE0;
+  color: #38AEE0;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 12px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  margin-right: 12px;
+}
+
+.mobi_connet-upload-btn:hover {
+  background-color: #f8f8f8;
+}
+
+/* This is the new container for layering */
+.mobi_connet-file-icon-wrapper {
+  position: relative;
+  width: 48px;  /* Set this to the size of your eclipse image */
+  height: 48px; /* Set this to the size of your eclipse image */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* This is the background (eclipse) image */
+.mobi_connet-file-icon-bg {
+  width: 100%;
+  height: 100%;
+}
+
+/* This is the foreground (cloud) image */
+.mobi_connet-file-icon-fg {
+  position: absolute;
+  width: 24px;  /* Set this to the size of your cloud icon */
+  height: 24px; /* Set this to the size of your cloud icon */
+  /* The position: absolute centers it on top of the eclipse */
+}
+
+/* Form Footer */
+.mobi_connet-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  /* padding-top: 24px; */
+  
+}
+
+.mobi_connet-policy-btn {
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.mobi_connet-policy-btn:hover {
+  color: #38AEE0;
+}
+
+.mobi_connet-submit-btn {
+  background-color: #38AEE0; /* Figma Color */
+  color: white;
+  border: none;
+  width: 90px; /* Figma Width */
+  height: 38px; /* Figma Height */
+  
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  
+  /* Added to center the text perfectly */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0; /* Remove old padding */
+}
+
+.mobi_connet-submit-btn:hover {
+  background-color: #0056b3;
+}
+
+.view-policies-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 45px;
+  padding-top: 24px;
+  /* --- ADDED --- */
+  /* This ensures it's a block and not inline */
+  width: -moz-fit-content;
+  width: fit-content; 
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  /* Updated responsive rule */
+  .row.controls-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  
+  .row.controls-row .control {
+     margin-bottom: 20px;
+  }
+
+  .mobi_connet-file-upload {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .mobi_connet-upload-btn {
+    margin-left: 0;
+    margin-top: 12px;
+  }
+  
+  .mobi_connet-page-wrapper {
+    padding: 16px;
+  }
+  
+  .mobi_connet-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
