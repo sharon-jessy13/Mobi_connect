@@ -177,6 +177,7 @@
   box-sizing: border-box; 
   font-family: inherit;
   align-content: center;
+  background-color: #ffffff;
 }
 
 .control-input-approval:focus,
@@ -205,11 +206,18 @@
   max-width: 100%; /* Good for responsiveness */
   resize: none; /* Disable user resizing */
 }
-
+#assetNumber.control-input-approval,
+#modelNumber.control-input-approval {
+  height: 48px;
+  width: 415px;
+  max-width: 100%; /* Good for responsiveness */
+  resize: none; /* Disable user resizing */
+  color: #101928;
+}
 #justification.control-input-approval {
   height: 90px;
   /* width: 1320px; */
-  
+  color: #000000;
 
 }
 
@@ -218,6 +226,7 @@
   height: 90px;
   /* width: 1320px; */
   max-width: 100%; /* Good for responsiveness */
+  color: #000000;
 }
 /* --- NEW ATTACHMENT BOX --- */
 .mobi_connet_approval-attachment-box {

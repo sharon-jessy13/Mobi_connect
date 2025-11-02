@@ -189,7 +189,7 @@
   font-family: inherit;
   text-align: left;
   align-content: center;
-  
+  background-color: #ffffff;
 }
 
 .control-input:focus,
@@ -216,12 +216,20 @@
   font-weight: 400;   /* Regular font weight */
   
 }
+
+#assetNumber.control-input,
+#modelNumber.control-input {
+  height: 48px;
+  width: 415px;
+  max-width: 100%; 
+  resize: none; 
+  color: #101928;
+}
 /* Justification Textarea */
 #justification.control-input {
   height: 90px;
   /* width: 1320px; */
-  
-
+  color: #000000;
 }
 
 /* Comments Textarea */
@@ -229,6 +237,7 @@
   height: 90px;
   /* width: 1320px; */
   max-width: 100%; /* Good for responsiveness */
+  color: #000000;
 }
 
 
